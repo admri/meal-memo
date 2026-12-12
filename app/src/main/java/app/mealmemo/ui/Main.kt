@@ -35,13 +35,17 @@ internal fun Main() {
     val navController = rememberNavController()
     val currentBackStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = currentBackStackEntry?.destination
+    val showBottomBar = TopLevelDestination.entries.any { currentDestination.isOnTab(it) }
 
     Scaffold(
         bottomBar = {
-            MealMemoBottomBar(
-                currentDestination = currentDestination,
-                onTabClick = { tab -> navController.navigateToTab(tab) },
-            )
+            // In Review Tab we want the bottom navigation to be hidden.
+            if (showBottomBar) {
+                MealMemoBottomBar(
+                    currentDestination = currentDestination,
+                    onTabClick = { tab -> navController.navigateToTab(tab) },
+                )
+            }
         },
     ) { innerPadding ->
         NavHost(
