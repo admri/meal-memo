@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mealmemo"
+    namespace = "app.mealmemo"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.mealmemo"
+        applicationId = "app.mealmemo"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
