@@ -1,4 +1,4 @@
-package com.example.mealmemo.ui.theme
+package app.mealmemo.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package com.example.mealmemo
+package app.mealmemo
 
 import org.junit.Test
 

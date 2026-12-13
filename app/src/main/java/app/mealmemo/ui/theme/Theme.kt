@@ -1,4 +1,4 @@
-package com.example.mealmemo.ui.theme
+package app.mealmemo.ui.theme
 
 import android.app.Activity
 import android.os.Build
