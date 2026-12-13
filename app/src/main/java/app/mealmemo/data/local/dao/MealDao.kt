@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface MealDao {
     @Transaction
-    @Query("SELECT * FROM meal_entries ORDER BY timeStampMillis DESC")
+    @Query("SELECT * FROM meal_entries ORDER BY timestampMillis DESC")
     fun observeAllMeals(): Flow<List<MealWithItems>>
 
     @Transaction
