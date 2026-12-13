@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">MealMemo</string>
+    <string name="today_title">Today</string>
+    <string name="today_add_entry">Add meal entry</string>
+    <string name="diary_title">Diary</string>
+    <string name="diary_open_sample_entry">Open sample entry</string>
+    <string name="overview_title">Overview</string>
+    <string name="ideas_title">Ideas</string>
+    <string name="settings_title">Settings</string>
+    <string name="review_title">Review</string>
+    <string name="review_new_entry">New entry</string>
+    <string name="review_editing_entry">Editing entry %1$d</string>
 </resources>
